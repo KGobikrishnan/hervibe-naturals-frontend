@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Sparkles, Menu, X } from "lucide-react";
+import Image from "next/image";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -35,8 +36,16 @@ export default function Navbar() {
       >
         <div className="flex items-center justify-between">
           {/* Brand Logo */}
-          <a href="#hero" className="flex items-center gap-2 group">
-            <span className="font-serif text-xl md:text-2xl font-bold tracking-wide text-dark-text relative">
+          <a href="#hero" className="flex items-center gap-2.5 group">
+            <div className="relative w-8 h-8 md:w-9 md:h-9 transition-transform duration-300 group-hover:scale-105">
+              <Image
+                src="/logo.png"
+                alt="Hervibe Naturals Logo"
+                fill
+                className="object-contain"
+              />
+            </div>
+            <span className="font-serif text-lg md:text-xl font-bold tracking-wide text-dark-text relative">
               Hervibe <span className="text-[#E48CA6]">Naturals</span>
               <span className="absolute -bottom-1 left-0 w-0 h-[2px] bg-gradient-to-r from-[#E48CA6] to-[#D4AF37] transition-all duration-300 group-hover:w-full" />
             </span>

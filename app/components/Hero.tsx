@@ -60,7 +60,7 @@ export default function Hero() {
             >
               <Sparkles className="w-3.5 h-3.5 text-[#E48CA6] animate-pulse" />
               <span className="text-xs font-semibold uppercase tracking-wider text-[#E48CA6]">
-                Our Store is Blossoming Soon
+                Our E-Com is Coming Soon
               </span>
             </motion.div>
 
@@ -69,20 +69,29 @@ export default function Hero() {
               variants={itemVariants}
               className="font-serif text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tight text-dark-text leading-[1.1] mb-6"
             >
-              Nature's Wellness, <br />
+              Wellness Crafted <br />
               <span className="bg-gradient-to-r from-[#E48CA6] via-[#F7C7D8] to-[#D4AF37] bg-clip-text text-transparent">
-                Crafted For Every Woman.
+                For Every Woman.
               </span>
             </motion.h1>
 
             {/* Subheading */}
             <motion.p
               variants={itemVariants}
-              className="font-sans text-base sm:text-lg text-secondary-text max-w-xl mb-8 leading-relaxed"
+              className="font-sans text-base sm:text-lg text-secondary-text max-w-xl mb-6 leading-relaxed"
             >
               Organic supplements, nourishing skincare and holistic wellness solutions
               designed to help women feel beautiful, confident and vibrant every day.
             </motion.p>
+
+            {/* Developer Credit */}
+            <motion.div
+              variants={itemVariants}
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/60 backdrop-blur-md border border-[#F7C7D8]/30 shadow-sm mb-8 text-xs sm:text-sm text-secondary-text font-medium"
+            >
+              <span className="w-2 h-2 rounded-full bg-[#E48CA6] animate-ping" />
+              Developed by <span className="font-semibold text-dark-text">Navi Promotions, Theni</span>
+            </motion.div>
 
             {/* CTA Buttons */}
             <motion.div
@@ -93,7 +102,7 @@ export default function Hero() {
                 href="#store"
                 className="shine-sweep group relative overflow-hidden px-8 py-4 rounded-full text-sm font-semibold uppercase tracking-wider text-white bg-gradient-to-r from-[#E48CA6] to-[#F7C7D8] shadow-lg shadow-[#E48CA6]/25 hover:shadow-xl hover:shadow-[#E48CA6]/30 transition-all duration-300 flex items-center justify-center gap-2"
               >
-                <span>Stay Tuned</span>
+                <span>Notify Me</span>
                 <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
               </a>
               <a
@@ -124,7 +133,7 @@ export default function Hero() {
             </motion.div>
           </motion.div>
 
-          {/* Premium Floating Product Showcase (Right) */}
+          {/* Premium Floating Showcase (Right) */}
           <div className="lg:col-span-5 relative flex items-center justify-center py-8">
             {/* Ambient Background Glow of the Product */}
             <div className="absolute w-72 h-72 rounded-full bg-gradient-to-tr from-[#E48CA6]/30 to-[#D9C2F0]/20 blur-3xl -z-10 animate-pulse duration-[6000ms]" />
@@ -133,17 +142,17 @@ export default function Hero() {
             <motion.div
               variants={floatAnimation}
               animate="animate"
-              className="relative w-64 sm:w-80 md:w-96 aspect-square max-w-md"
+              className="relative w-72 sm:w-88 md:w-96 aspect-square max-w-md"
             >
-              {/* Product Image */}
-              <div className="relative w-full h-full rounded-full border border-white/60 p-4 bg-white/20 backdrop-blur-sm shadow-2xl flex items-center justify-center">
+              {/* Logo Showcase */}
+              <div className="relative w-full h-full rounded-full border border-white/60 p-8 bg-white/30 backdrop-blur-md shadow-2xl flex items-center justify-center">
                 <Image
-                  src="/hero_product.png"
-                  alt="Hervibe Naturals Daily Radiance Premium Supplement Bottle"
-                  width={340}
-                  height={340}
+                  src="/logo.png"
+                  alt="Hervibe Naturals Logo"
+                  width={320}
+                  height={320}
                   priority
-                  className="object-contain drop-shadow-[0_15px_30px_rgba(228,140,166,0.3)] rounded-3xl"
+                  className="object-contain drop-shadow-[0_15px_30px_rgba(228,140,166,0.25)] transition-all duration-500 hover:scale-105"
                 />
               </div>
 
