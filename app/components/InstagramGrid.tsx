@@ -2,7 +2,7 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { Sparkles } from "lucide-react";
+import { Sparkles, Heart } from "lucide-react";
 import { FaInstagram } from "react-icons/fa";
 import Image from "next/image";
 
@@ -12,49 +12,51 @@ export default function InstagramGrid() {
       type: "image",
       src: "/hero_product.png",
       tag: "#DailyRadiance",
+      subtitle: "Cold-Pressed Active Botanicals",
       cols: "md:col-span-1 md:row-span-2",
-      height: "h-[320px] md:h-[480px]",
+      height: "h-[340px] md:h-[500px]",
     },
     {
       type: "quote",
-      quote: "Breathe in purity, exhale radiance.",
-      author: "Hervibe Wisdom",
+      quote: "Breathe in pure botanicals, exhale effortless radiance.",
+      author: "Hervibe Wellness Principle",
       cols: "md:col-span-1 md:row-span-1",
-      height: "h-[230px]",
+      height: "h-[240px]",
       bg: "bg-gradient-to-tr from-[#FFF1F5] via-white to-[#F7C7D8]/30",
     },
     {
       type: "image",
       src: "/skincare_product.png",
       tag: "#SelfCareRitual",
+      subtitle: "Bio-Identical Nourishment",
       cols: "md:col-span-1 md:row-span-2",
-      height: "h-[320px] md:h-[480px]",
+      height: "h-[340px] md:h-[500px]",
     },
     {
       type: "vibe",
-      title: "The Botanical Standard",
-      desc: "Zero synthetics. 100% active organic ingredients curated with clinical dosage.",
+      title: "The Clean Formulation Standard",
+      desc: "0% Synthetic chemicals. 100% Active botanical vitality formulated in harmony with female biology.",
       cols: "md:col-span-1 md:row-span-1",
-      height: "h-[230px]",
+      height: "h-[240px]",
       bg: "bg-gradient-to-br from-[#FFF9F7] via-white to-[#D9C2F0]/25",
     },
   ];
 
   return (
-    <section id="gallery" className="relative py-20 md:py-28 overflow-hidden bg-gradient-to-b from-transparent to-[#FFF9F7]">
+    <section id="gallery" className="relative py-24 md:py-32 overflow-hidden bg-gradient-to-b from-transparent to-[#FFF9F7]">
       <div className="mx-auto max-w-7xl px-4 md:px-8 w-full relative z-10">
         
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#E48CA6]/15 text-[#E48CA6] mb-4">
+          <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/80 backdrop-blur-md border border-[#F7C7D8] text-[#E48CA6] mb-4 shadow-sm">
             <FaInstagram className="w-3.5 h-3.5" />
-            <span className="text-[10px] font-bold uppercase tracking-wider">Aesthetic Grid</span>
+            <span className="text-[10px] font-bold uppercase tracking-wider">Aesthetic Life</span>
           </div>
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-dark-text mb-4">
             Inspiring Daily Harmony
           </h2>
           <p className="font-sans text-sm sm:text-base text-secondary-text leading-relaxed">
-            Follow our journey towards peak organic wellness. A glimpse into our daily botanical rituals.
+            Follow our botanical journey on Instagram. A sanctuary of mindful daily routines and women's health insights.
           </p>
         </div>
 
@@ -69,18 +71,21 @@ export default function InstagramGrid() {
                   whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true, margin: "-5%" }}
                   transition={{ duration: 0.6, delay: idx * 0.1 }}
-                  className={`group relative overflow-hidden rounded-[2rem] border border-white/60 shadow-sm ${post.cols} ${post.height}`}
+                  className={`group relative overflow-hidden rounded-[2.5rem] border border-white shadow-md ${post.cols} ${post.height}`}
                 >
                   <Image
                     src={post.src}
                     alt="Hervibe Naturals wellness aesthetic photo"
                     fill
-                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
+                    sizes="(max-width: 768px) 100vw, 300px"
                     className="object-cover group-hover:scale-105 transition-transform duration-700"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
-                    <span className="text-white font-sans text-xs font-semibold uppercase tracking-wider">
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                    <span className="text-white font-sans text-xs font-bold uppercase tracking-wider">
                       {post.tag}
+                    </span>
+                    <span className="text-white/80 text-[11px] font-medium mt-0.5">
+                      {post.subtitle}
                     </span>
                   </div>
                 </motion.div>
@@ -95,10 +100,10 @@ export default function InstagramGrid() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.6, delay: idx * 0.1 }}
-                  className={`rounded-[2rem] p-8 flex flex-col justify-center text-center glass-panel border border-white/70 shadow-sm relative overflow-hidden ${post.cols} ${post.height} ${post.bg}`}
+                  className={`rounded-[2.5rem] p-8 flex flex-col justify-center text-center glass-panel border border-white shadow-md relative overflow-hidden group hover:border-[#E48CA6]/40 transition-all ${post.cols} ${post.height} ${post.bg}`}
                 >
-                  <Sparkles className="w-5 h-5 text-[#E48CA6] mx-auto mb-4 opacity-60" />
-                  <p className="font-serif text-lg font-bold text-dark-text italic mb-2 leading-relaxed">
+                  <Sparkles className="w-5 h-5 text-[#E48CA6] mx-auto mb-4 opacity-70 group-hover:scale-110 transition-transform" />
+                  <p className="font-serif text-lg font-bold text-dark-text italic mb-3 leading-relaxed">
                     "{post.quote}"
                   </p>
                   <span className="text-[10px] font-bold text-[#D4AF37] uppercase tracking-widest">
@@ -116,9 +121,13 @@ export default function InstagramGrid() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: idx * 0.1 }}
-                className={`rounded-[2rem] p-8 flex flex-col justify-center text-left glass-panel border border-white/70 shadow-sm relative overflow-hidden ${post.cols} ${post.height} ${post.bg}`}
+                className={`rounded-[2.5rem] p-8 flex flex-col justify-center text-left glass-panel border border-white shadow-md relative overflow-hidden group hover:border-[#E48CA6]/40 transition-all ${post.cols} ${post.height} ${post.bg}`}
               >
-                <h3 className="font-serif text-base font-bold text-dark-text mb-2">
+                <div className="flex items-center gap-1.5 text-[#E48CA6] mb-3">
+                  <Heart className="w-4 h-4 fill-[#E48CA6]" />
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-dark-text">Our Philosophy</span>
+                </div>
+                <h3 className="font-serif text-base font-bold text-dark-text mb-2 leading-snug">
                   {post.title}
                 </h3>
                 <p className="font-sans text-xs text-secondary-text leading-relaxed">
@@ -133,3 +142,4 @@ export default function InstagramGrid() {
     </section>
   );
 }
+
